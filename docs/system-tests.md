@@ -50,7 +50,7 @@ Do a **clean start**, so every test begins with no data:
 | ST-UC1-S4-01 | Instructor | Delete an expense<br>**Technique:** REQ<br>**Preconditions:** ST-UC1-S1-01 done<br>**Input:** Click **Delete** on `Rent`. Then refresh the page | The row disappears and stays gone after the refresh. "No expenses found." is shown |  |
 | ST-UC2-S1-01 | Instructor | Add a valid salary<br>**Technique:** REQ<br>**Input:** Pay date `2026-11-01`, amount `3000`. Click **Add salary** | Row `Nov 2026 · 3000.00` appears. The form clears |  |
 | ST-UC2-S1-02 | Instructor | Negative amount<br>**Technique:** DT<br>**Input:** Pay date `2026-11-01`, amount `-500`. Click **Add salary** | Browser shows "Value must be greater than or equal to 0.01." Nothing is added |  |
-|  |  | TODO (UC-2): Add a salary whose amount has more than 2 decimals |  |  |
+| ST-UC2-S1-03 | Matthew |  |  |  |
 |  |  | TODO (UC-2): Edit a salary |  |  |
 |  |  | TODO (UC-2): Delete a salary |  |  |
 |  |  | TODO (UC-2): Pay date left empty |  |  |
